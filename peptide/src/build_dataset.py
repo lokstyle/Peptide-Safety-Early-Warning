@@ -8,7 +8,7 @@ from symptoms import SYMPTOMS, extract, meddra
 
 D = "../data"
 
-# ---------- posts ----------
+# posts
 posts = []
 for fn in glob.glob(f"{D}/raw/reddit/*.jsonl"):
     for line in open(fn):
@@ -23,7 +23,7 @@ posts["peps"] = posts["text"].map(lambda t: {k for k, rx in PEP_RX.items() if rx
 posts["syms"] = posts["text"].map(extract)
 print("posts", len(posts), "with a peptide", (posts.peps.str.len() > 0).sum())
 
-# ---------- pubmed ----------
+# pubmed
 pub = []
 for pep in PEPTIDES:
     for r in json.load(open(f"{D}/raw/pubmed/{pep}.json")):
@@ -42,7 +42,7 @@ for pep in PEPTIDES:
 pub = pd.DataFrame(pub)
 print("pubmed records", len(pub))
 
-# ---------- faers ----------
+# faers
 F = json.load(open(f"{D}/raw/faers/faers_counts.json"))
 def faers(pep, sym, win):
     rec = F.get(f"{pep}|{win}", {"total": 0, "rx": {}})
@@ -56,7 +56,7 @@ def faers(pep, sym, win):
 
 from config import FAERS_MIN_APPROVED, FAERS_MIN_UNAPPROVED
 def signal(a, prr, approved):
-    # approved drugs: Evans criteria for a disproportionality signal (n >= 3, PRR >= 2)
+    # approved drugs: Evans criteria for a disproportionality signal
     # unapproved peptides: almost never reported, so any report of the pair counts
     return (a >= FAERS_MIN_APPROVED and prr >= 2) if approved else (a >= FAERS_MIN_UNAPPROVED)
 
@@ -98,7 +98,7 @@ for fold, f in FOLDS.items():
             elif n_animal: tier = "animal only"
             else: tier = "anecdote only"
             known_before = signal(a, prr, info['approved']) or n_case > 0
-            # ---- label (only data inside the label window) ----
+            # label
             a2, nd2, prr2 = faers(pep, s, f"{fold}_post")
             new_case = Ap[Ap.syms.map(lambda x: s in x) & Ap.case]
             confirmed = signal(a2, prr2, info['approved']) or len(new_case) > 0
