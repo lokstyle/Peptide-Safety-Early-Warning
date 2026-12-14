@@ -10,7 +10,7 @@ Predicts which side effects of newer peptides (BPC 157, TB 500, melanotan, GHK C
 pip install pandas numpy scikit-learn lightgbm matplotlib
 cd src
 python fetch_pubmed.py                         # PubMed abstracts for each peptide
-OPENFDA_KEY=<your key> python fetch_faers.py   # FAERS counts per time window (free key at open.fda.gov)
+OPENFDA_KEY=<your key> python fetch_faers.py   # FAERS counts per time window
 python build_dataset.py                        # features and labels, one row per fold/peptide/symptom
 python train_eval.py                           # validation, test, ablation, bootstrap, figures -> results/
 ```
@@ -41,6 +41,6 @@ python train_eval.py                           # validation, test, ablation, boo
 
 **Known limits.** FAERS has duplicate and stimulated reports and depends on product names typed by reporters, which undercounts unapproved peptides. The symptom lexicon has about 77% precision on a hand checked held out sample. Labels for unapproved peptides are weaker because there is no official label to check.
 
-## AI use
+## Public data use
 
-Code and report drafting were done with help from Claude (Anthropic). All data comes from the public sources above and all numbers in the report are produced by this code.
+All data comes from the public sources mentioned above and all numbers in the report are produced by this code.
