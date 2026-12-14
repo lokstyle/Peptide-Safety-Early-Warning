@@ -35,7 +35,7 @@ python train_eval.py                           # validation, test, ablation, boo
 
 **Time design.** Two folds. Train fold uses data before 2023-01-01 as input and outcomes from 2023-01-01 to 2024-06-30 as labels. Test fold uses data before 2024-07-01 as input and outcomes from 2024-07-01 to 2025-12-31 as labels. PubMed timing uses the Entrez date (when the article entered PubMed). FAERS timing uses the FDA receive date.
 
-**Confirmation rule (label).** A peptide and symptom pair is confirmed in a fold if, inside the label window, there is at least one new PubMed case report mentioning both, or the FAERS reports for that pair meet the Evans signal criteria (at least 3 reports and a proportional reporting ratio of at least 2). The rule is defined in `src/config.py` and `src/build_dataset.py` and was fixed before any model was trained.
+**Confirmation rule (label).** A peptide and symptom pair is confirmed in a fold if, inside the label window, there is at least one new PubMed case report mentioning both, or new FAERS reports meet the Evans signal criteria (at least 3 reports and a proportional reporting ratio of at least 2) for approved drugs, or at least one new FAERS report appears for unapproved peptides. The rule is defined in `src/config.py` and `src/build_dataset.py` and was fixed before any model was trained.
 
 **Patient signal.** FAERS reports where the reporter is a consumer (primarysource.qualification = 5), used in place of forum posts.
 
