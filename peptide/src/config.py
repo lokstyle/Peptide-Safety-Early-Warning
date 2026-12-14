@@ -2,7 +2,7 @@
 before any model is trained, so labels can never depend on model output."""
 import datetime as dt
 
-# Peptide -> spellings used to find it in posts, FAERS, and PubMed.
+# Peptide: spellings used to find it in posts, FAERS, and PubMed.
 PEPTIDES = {
     # FDA approved (have official labels)
     "teriparatide":  {"approved": True,  "post": ["teriparatide", "forteo", "bonsity"],
@@ -53,10 +53,10 @@ FOLDS = {
 }
 FIRST_DATE = dt.date(2004, 1, 1)
 
-# Confirmation rule (fixed in advance).
+# Confirmation rule.
 # A peptide/symptom pair is CONFIRMED in a fold if, inside the label window, there is
 #   (a) at least 1 new PubMed article indexed as a case report / adverse effect paper
 #       that mentions both the peptide and the symptom, OR
 #   (b) at least FAERS_MIN new FAERS reports listing both the peptide and the symptom.
-FAERS_MIN_APPROVED = 3   # Evans criteria: at least 3 reports and PRR >= 2
+FAERS_MIN_APPROVED = 3   # Evans criteria: at least 3 reports and PRR
 FAERS_MIN_UNAPPROVED = 1 # unapproved peptides are rarely reported at all
