@@ -48,7 +48,7 @@ def metrics(d, score):
 
 def gbm(params): return lgb.LGBMClassifier(verbose=-1, random_state=0, **params)
 
-# ---------------- validation: leave one peptide out on the train fold ----------------
+# validation: leave one peptide out on the train fold
 grid = [dict(n_estimators=n, learning_rate=lr, num_leaves=nl, min_child_samples=mc, class_weight="balanced")
         for n, lr, nl, mc in itertools.product([100, 300], [0.03, 0.1], [4, 8, 16], [5, 20])]
 def lopo(make, feats):
@@ -74,7 +74,7 @@ lr_val = {C: average_precision_score(tr.label, lopo(lambda: make_pipeline(Standa
 bestC = max(lr_val, key=lr_val.get)
 print("best gbm", best, "best C", bestC)
 
-# ---------------- final test ----------------
+# final test
 scores = {}
 scores[BASE_NAME] = te[CNT].values.astype(float) + 1e-6 * te.faers_n.values
 scores["Baseline: FAERS PRR"] = np.where(te.faers_n > 0, te.log_prr, -99) + 1e-6 * te[CNT].values
@@ -91,7 +91,7 @@ for k, s in scores.items():
 tab = pd.DataFrame(res).T
 tab.to_csv(f"{R}/test_results.csv"); print(tab.round(3))
 
-# ---------------- bootstrap over peptides (paired) ----------------
+# bootstrap over peptides (paired)
 prop, base = "GBM: all features (proposed)", BASE_NAME
 peps = sorted(set(perpep[prop]) & set(perpep[base]))
 boot = {}
@@ -116,7 +116,7 @@ for b in [base, "Baseline: FAERS PRR", "Logistic regression"]:
                "AP p (one sided)": float((apd <= 0).mean())}
 json.dump(boot, open(f"{R}/bootstrap.json", "w"), indent=1); print(json.dumps(boot, indent=1))
 
-# ---------------- lead time for top 10 flags confirmed by case reports ----------------
+# lead time for top 10 flags confirmed by case reports
 te["score"] = scores[prop]
 te["rank"] = te.groupby("pep").score.rank(ascending=False, method="first")
 hits = te[(te["rank"] <= 10) & (te.label_case == 1) & te.first_case_date.notna()].copy()
@@ -125,7 +125,7 @@ hits["lead_months"] = (pd.to_datetime(hits.first_case_date) - cut).dt.days / 30.
 lead = {"n": int(len(hits)), "median_months": float(hits.lead_months.median()) if len(hits) else None}
 json.dump(lead, open(f"{R}/lead_time.json", "w"))
 
-# ---------------- per peptide table and example watchlists ----------------
+# per peptide table and example watchlists
 pp_tab = pd.DataFrame(perpep).round(2)
 pp_tab["positives"] = te.groupby("pep").label.sum()
 pp_tab["candidates"] = te.groupby("pep").size()
@@ -133,13 +133,13 @@ pp_tab.to_csv(f"{R}/per_peptide_p10.csv")
 wl = te.sort_values(["pep", "score"], ascending=[True, False]).groupby("pep").head(10)
 wl[["pep", "sym", "score", "tier", CNT, "faers_n", "label", "known_before"]].to_csv(f"{R}/watchlists_top10.csv", index=False)
 
-# ---------------- feature importance ----------------
+# feature importance
 m, feats = models[prop]
 pi = permutation_importance(m, te[feats], te.label, scoring="average_precision", n_repeats=20, random_state=0)
 imp = pd.Series(pi.importances_mean, index=feats).sort_values()
 imp.to_csv(f"{R}/feature_importance.csv")
 
-# ---------------- figures ----------------
+# figures
 plt.rcParams.update({"font.size": 10})
 order = list(scores)
 fig, ax = plt.subplots(figsize=(8, 3.8))
