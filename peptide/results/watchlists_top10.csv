@@ -1,0 +1,172 @@
+pep,sym,score,tier,c_n,faers_n,label,known_before
+abaloparatide,hypercalcaemia,0.9448444643352458,randomized/clinical trial,177,256,1,1
+abaloparatide,nausea,0.9212584298687774,randomized/clinical trial,1852,2396,1,1
+abaloparatide,headache,0.9212584298687774,randomized/clinical trial,2623,3332,1,1
+abaloparatide,dizziness,0.9212584298687774,randomized/clinical trial,1994,2497,1,1
+abaloparatide,injection_site,0.9202582900689461,randomized/clinical trial,1060,1277,1,1
+abaloparatide,arthralgia,0.9202582900689461,randomized/clinical trial,979,1214,1,1
+abaloparatide,tachycardia,0.9152637886210045,case reports only,1398,1752,1,1
+abaloparatide,palpitations,0.9141945993430722,human observational,1015,1355,1,1
+abaloparatide,back_pain,0.9118828444362257,human observational,725,962,1,1
+abaloparatide,myalgia,0.9093439162721562,case reports only,418,543,1,1
+afamelanotide,infection,0.10014565363468074,case reports only,0,1,0,0
+afamelanotide,fatigue,0.1001097308098233,randomized/clinical trial,0,1,0,0
+afamelanotide,rash,0.1001097308098233,randomized/clinical trial,0,1,0,0
+afamelanotide,nausea,0.09570254465075433,randomized/clinical trial,0,0,0,0
+afamelanotide,oedema,0.09454881220750846,randomized/clinical trial,0,0,1,0
+afamelanotide,back_pain,0.09454881220750846,randomized/clinical trial,0,0,0,0
+afamelanotide,hypotension,0.08526101818872402,case reports only,0,1,0,0
+afamelanotide,hypersensitivity,0.08526101818872402,human observational,0,2,0,0
+afamelanotide,pruritus,0.08034728022896986,human observational,0,0,0,0
+afamelanotide,paraesthesia,0.08034728022896986,anecdote only,0,0,0,0
+bpc157,muscle_spasms,0.2964016787091925,case reports only,1,1,0,1
+bpc157,hypoglycaemia,0.24184215134579365,case reports only,1,1,0,1
+bpc157,paraesthesia,0.20455792260019345,case reports only,1,1,0,1
+bpc157,dyspnoea,0.20432935955600479,case reports only,1,1,0,1
+bpc157,injection_site,0.17987177487043882,case reports only,2,2,0,1
+bpc157,pain_extremity,0.17987177487043882,case reports only,1,1,0,1
+bpc157,nausea,0.1796645647965082,case reports only,1,1,1,1
+bpc157,vomiting,0.1796645647965082,case reports only,1,1,0,1
+bpc157,abdominal_pain,0.1796645647965082,case reports only,1,1,0,1
+bpc157,depression,0.17843796841575627,case reports only,0,1,0,1
+bremelanotide,nausea,0.9405964119895887,randomized/clinical trial,84,140,1,1
+bremelanotide,vomiting,0.9312794599148749,case reports only,32,46,1,1
+bremelanotide,headache,0.9258371857061043,randomized/clinical trial,33,56,1,1
+bremelanotide,flushing,0.924762238580285,randomized/clinical trial,14,30,1,1
+bremelanotide,brain_fog,0.9082542637436203,case reports only,10,17,1,1
+bremelanotide,dizziness,0.9014334014746269,case reports only,14,20,0,1
+bremelanotide,injection_site,0.897231322815295,randomized/clinical trial,8,24,0,1
+bremelanotide,insomnia,0.8782635025003448,case reports only,7,10,0,1
+bremelanotide,rash,0.7817662354052062,case reports only,9,13,0,0
+bremelanotide,muscle_spasms,0.716538824740679,case reports only,6,7,0,1
+cjc1295,infection,0.06902576488371454,case reports only,0,1,0,1
+difelikefalin,dizziness,0.8815227447689321,randomized/clinical trial,4,31,1,1
+difelikefalin,hypotension,0.8305886668686279,case reports only,1,13,1,1
+difelikefalin,fatigue,0.8288943627852153,randomized/clinical trial,2,21,0,0
+difelikefalin,somnolence,0.8157883909998961,randomized/clinical trial,4,31,1,1
+difelikefalin,nausea,0.7836626675721393,case reports only,1,14,0,0
+difelikefalin,pruritus,0.6764367191000599,randomized/clinical trial,4,8,1,1
+difelikefalin,vomiting,0.6231978156294014,randomized/clinical trial,0,7,0,0
+difelikefalin,paraesthesia,0.567285628843515,randomized/clinical trial,0,4,0,0
+difelikefalin,insomnia,0.5594408637840116,case reports only,2,5,0,0
+difelikefalin,chest_pain,0.5410591575512231,case reports only,1,5,0,0
+ghkcu,anxiety,0.1141617821992478,human observational,0,0,0,0
+ghkcu,hypersensitivity,0.1141617821992478,animal only,0,0,1,0
+ghkcu,fatigue,0.084397769460841,anecdote only,0,0,0,0
+ghkcu,rash,0.084397769460841,human observational,0,0,0,0
+ghkcu,hyperpigmentation,0.07407710225805296,human observational,0,0,0,0
+ghkcu,libido_change,0.07407710225805296,human observational,0,0,0,0
+ghkcu,acne,0.07407710225805296,anecdote only,0,0,0,0
+ghkcu,cancer_growth,0.07407710225805296,human observational,0,0,0,0
+ghkcu,hair_loss,0.06835226344471239,human observational,0,0,0,0
+ghkcu,infection,0.06835226344471239,human observational,0,0,0,0
+ipamorelin,constipation,0.17529689824165168,case reports only,1,1,0,1
+ipamorelin,nausea,0.15256878669654667,case reports only,1,1,0,1
+ipamorelin,vomiting,0.15256878669654667,case reports only,1,1,0,1
+ipamorelin,arthralgia,0.15256878669654667,case reports only,1,1,0,1
+ipamorelin,palpitations,0.12988893932973442,case reports only,1,1,0,1
+ipamorelin,cancer_growth,0.1296790810428366,human observational,0,0,0,0
+ipamorelin,hot_flush,0.11463430136683023,case reports only,0,1,0,1
+ipamorelin,infection,0.11463430136683023,case reports only,0,1,0,1
+ipamorelin,weight_gain,0.11203895321160211,human observational,0,0,0,0
+ipamorelin,rash,0.11079879640494542,case reports only,0,2,0,1
+melanotan,melanoma,0.197545810209926,human observational,0,0,1,1
+melanotan,hypertension,0.14507230579716332,animal only,0,0,0,0
+melanotan,weight_gain,0.12100156624218394,animal only,0,0,0,0
+melanotan,hyperglycaemia,0.10181193062891772,human observational,0,0,0,0
+melanotan,abdominal_pain,0.06967514516018264,case reports only,0,1,0,1
+melanotan,fatigue,0.06842149002943318,randomized/clinical trial,0,0,0,0
+melanotan,nausea,0.06618578922022318,randomized/clinical trial,0,0,0,1
+melanotan,libido_change,0.06125939455978402,animal only,0,0,0,0
+melanotan,anxiety,0.0564647282766521,human observational,0,0,0,1
+melanotan,depression,0.0564647282766521,human observational,0,0,0,0
+plecanatide,diarrhoea,0.9408117458646535,randomized/clinical trial,221,327,1,1
+plecanatide,constipation,0.9344489914623445,randomized/clinical trial,91,134,1,1
+plecanatide,abdominal_pain,0.9344489914623445,randomized/clinical trial,113,178,1,1
+plecanatide,muscle_spasms,0.916620003640231,case reports only,35,65,1,1
+plecanatide,fatigue,0.9022184387110291,human observational,91,144,0,0
+plecanatide,nausea,0.8982074692882747,human observational,75,129,1,1
+plecanatide,headache,0.8982074692882747,case reports only,67,116,0,1
+plecanatide,rash,0.8953197441625269,case reports only,49,71,0,0
+plecanatide,dizziness,0.8948520455277169,case reports only,50,83,1,0
+plecanatide,back_pain,0.8947164019356574,case reports only,22,37,1,1
+semax_selank,anxiety,0.11947889113791606,randomized/clinical trial,0,0,0,0
+semax_selank,depression,0.11947889113791606,randomized/clinical trial,0,0,0,0
+semax_selank,emotional,0.11947889113791606,randomized/clinical trial,0,0,0,0
+semax_selank,rash,0.07596926466928038,animal only,0,0,0,0
+semax_selank,diarrhoea,0.06983778436451955,animal only,0,0,0,0
+semax_selank,hypertension,0.0668001770015734,human observational,0,0,0,0
+semax_selank,hypersensitivity,0.06475289197196939,randomized/clinical trial,0,0,0,0
+semax_selank,dyspnoea,0.05902228737639233,case reports only,0,1,0,1
+semax_selank,oedema,0.0564647282766521,animal only,0,0,0,0
+semax_selank,muscle_spasms,0.0564647282766521,animal only,0,0,0,0
+sermorelin,chest_pain,0.5890154593785812,case reports only,2,2,0,1
+sermorelin,pruritus,0.5885232948945731,case reports only,2,3,1,1
+sermorelin,injection_site,0.5883414245667862,randomized/clinical trial,0,4,0,1
+sermorelin,thyroid,0.5825966478502148,randomized/clinical trial,1,1,0,1
+sermorelin,rash,0.5694253469653197,case reports only,3,6,0,1
+sermorelin,dizziness,0.5677827092853472,case reports only,1,1,1,1
+sermorelin,diarrhoea,0.5585771017408298,human observational,0,2,0,1
+sermorelin,abdominal_pain,0.5497263468595791,case reports only,2,2,0,1
+sermorelin,hypertension,0.5403971623032201,case reports only,1,3,0,1
+sermorelin,hypersensitivity,0.5403971623032201,case reports only,1,3,1,1
+setmelanotide,injection_site,0.9278118295447249,randomized/clinical trial,6,31,1,1
+setmelanotide,nausea,0.9258371857061043,randomized/clinical trial,10,21,1,1
+setmelanotide,headache,0.9119092295889045,case reports only,6,12,1,1
+setmelanotide,hyperpigmentation,0.8996982866048638,randomized/clinical trial,8,29,1,1
+setmelanotide,diarrhoea,0.850778165631105,randomized/clinical trial,2,10,1,1
+setmelanotide,fatigue,0.8311083453406451,case reports only,3,14,1,1
+setmelanotide,vomiting,0.7381855284754268,randomized/clinical trial,5,7,1,1
+setmelanotide,muscle_spasms,0.6745745602833852,case reports only,3,4,1,1
+setmelanotide,abdominal_pain,0.6705995932906387,case reports only,3,8,1,1
+setmelanotide,anxiety,0.6440714901580563,human observational,1,4,1,1
+tb500,hypertension,0.25219305495439126,human observational,1,1,0,1
+tb500,melanoma,0.197545810209926,human observational,0,0,0,0
+tb500,liver,0.17550984276420872,human observational,1,1,0,1
+tb500,infection,0.15716419710965412,human observational,0,0,0,0
+tb500,cancer_growth,0.15226550893650143,human observational,0,0,0,1
+tb500,hyperglycaemia,0.12273708713033692,human observational,0,0,0,0
+tb500,muscle_spasms,0.09678314505108643,animal only,0,0,0,0
+tb500,anxiety,0.07724612249406061,animal only,0,0,0,0
+tb500,syncope,0.07724612249406061,animal only,0,0,0,0
+tb500,hypersensitivity,0.07724612249406061,human observational,0,0,0,0
+teduglutide,abdominal_pain,0.9448653116988042,randomized/clinical trial,615,1279,1,1
+teduglutide,diarrhoea,0.9397903490874513,randomized/clinical trial,428,827,1,1
+teduglutide,vomiting,0.9202582900689461,randomized/clinical trial,333,688,1,1
+teduglutide,nausea,0.9142078319161557,randomized/clinical trial,443,899,1,1
+teduglutide,decreased_appetite,0.9133225181385465,case reports only,229,413,1,1
+teduglutide,weight_gain,0.9129780976080597,case reports only,443,731,1,1
+teduglutide,fever,0.9040801545175663,case reports only,298,688,1,1
+teduglutide,oedema,0.8922901515792713,randomized/clinical trial,143,373,1,1
+teduglutide,kidney_stone,0.8906350390697743,case reports only,81,190,1,1
+teduglutide,muscle_spasms,0.888864390183458,case reports only,136,285,1,1
+teriparatide,muscle_spasms,0.9504419747651656,randomized/clinical trial,4519,5662,1,1
+teriparatide,back_pain,0.9479528337321468,randomized/clinical trial,4437,5820,1,1
+teriparatide,dizziness,0.944146837184611,randomized/clinical trial,6182,8652,1,1
+teriparatide,nausea,0.9285706501371025,randomized/clinical trial,6501,8812,0,1
+teriparatide,injection_site,0.9243183711919127,randomized/clinical trial,8558,11330,1,1
+teriparatide,arthralgia,0.9243183711919127,randomized/clinical trial,6599,8474,1,1
+teriparatide,pain_extremity,0.910846622559457,human observational,6450,8255,1,1
+teriparatide,fatigue,0.8851426396346808,randomized/clinical trial,9327,12796,0,1
+teriparatide,myalgia,0.8814107001597786,case reports only,1893,2496,1,1
+teriparatide,tachycardia,0.8717215598119137,case reports only,1644,2361,1,1
+tesamorelin,injection_site,0.9389484675923091,randomized/clinical trial,244,432,1,1
+tesamorelin,weight_gain,0.9341603158506648,randomized/clinical trial,86,168,1,1
+tesamorelin,hyperglycaemia,0.931644336883727,randomized/clinical trial,52,117,1,1
+tesamorelin,arthralgia,0.9312786247565049,human observational,121,234,1,1
+tesamorelin,paraesthesia,0.9283650487956299,case reports only,100,197,1,1
+tesamorelin,pain_extremity,0.927428454775934,case reports only,81,143,1,1
+tesamorelin,carpal_tunnel,0.9188185432293455,case reports only,15,36,1,1
+tesamorelin,myalgia,0.9184713683245942,case reports only,45,92,1,1
+tesamorelin,hot_flush,0.8986268633592635,case reports only,15,37,0,1
+tesamorelin,palpitations,0.8930038931372888,case reports only,14,28,0,0
+vosoritide,injection_site,0.9275787829118508,human observational,189,189,1,1
+vosoritide,fever,0.9160155195078201,case reports only,39,39,1,1
+vosoritide,vomiting,0.9013873743683246,randomized/clinical trial,26,26,1,1
+vosoritide,lethargy_crash,0.6566084285076709,case reports only,5,5,1,1
+vosoritide,decreased_appetite,0.6180552682048913,case reports only,7,7,0,0
+vosoritide,increased_appetite,0.5681571480641464,case reports only,2,3,1,1
+vosoritide,syncope,0.4749947294068892,case reports only,5,7,0,0
+vosoritide,kidney_stone,0.4730114576681812,case reports only,2,2,0,0
+vosoritide,somnolence,0.42329255647105485,case reports only,4,4,0,0
+vosoritide,hair_loss,0.42329255647105485,case reports only,4,4,0,0

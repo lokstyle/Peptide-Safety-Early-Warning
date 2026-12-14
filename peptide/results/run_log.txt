@@ -1,0 +1,55 @@
+best gbm {'n_estimators': 100, 'learning_rate': 0.03, 'num_leaves': 8, 'min_child_samples': 5, 'class_weight': 'balanced'} best C 0.1
+                                 P@10  P@10 approved  ...  AUROC  AP emerging
+Baseline: patient report count  0.450           0.58  ...  0.685        0.192
+Baseline: FAERS PRR             0.536           0.70  ...  0.787        0.330
+Logistic regression             0.514           0.67  ...  0.775        0.322
+GBM: patient signal only        0.529           0.69  ...  0.859        0.471
+GBM: evidence only              0.550           0.71  ...  0.859        0.401
+GBM: all features (proposed)    0.521           0.68  ...  0.861        0.429
+
+[6 rows x 6 columns]
+{
+ "Baseline: patient report count": {
+  "P@10 diff": 0.07142857142857144,
+  "P@10 95% CI": [
+   0.021428571428571436,
+   0.12142857142857147
+  ],
+  "P@10 p (one sided)": 0.002,
+  "AP diff": 0.3156855980304505,
+  "AP 95% CI": [
+   0.14399197478019046,
+   0.3631459907834799
+  ],
+  "AP p (one sided)": 0.0
+ },
+ "Baseline: FAERS PRR": {
+  "P@10 diff": -0.014285714285714282,
+  "P@10 95% CI": [
+   -0.07142857142857141,
+   0.04285714285714285
+  ],
+  "P@10 p (one sided)": 0.6865,
+  "AP diff": 0.2662671808899563,
+  "AP 95% CI": [
+   0.03957616496021025,
+   0.3111894634059151
+  ],
+  "AP p (one sided)": 0.004
+ },
+ "Logistic regression": {
+  "P@10 diff": 0.007142857142857151,
+  "P@10 95% CI": [
+   -0.028571428571428564,
+   0.04285714285714287
+  ],
+  "P@10 p (one sided)": 0.305,
+  "AP diff": 0.1043649518017179,
+  "AP 95% CI": [
+   0.03120880712470703,
+   0.15999099366372824
+  ],
+  "AP p (one sided)": 0.0015
+ }
+}
+{'train_pairs': 558, 'train_pos': 163, 'test_pairs': 628, 'test_pos': 176, 'test_pos_approved': 156, 'test_pos_unapproved': 20, 'test_emerging_pairs': 414, 'test_emerging_pos': 65, 'test_pos_case': 20, 'test_pos_faers': 163, 'best_gbm': {'n_estimators': 100, 'learning_rate': 0.03, 'num_leaves': 8, 'min_child_samples': 5, 'class_weight': 'balanced'}, 'best_C': 0.1, 'lr_val': {0.01: 0.564784009400454, 0.1: 0.6147816803726787, 1: 0.5923570685717119, 10: 0.5746993744623241}, 'lead': {'n': 8, 'median_months': 7.769382391590012}}

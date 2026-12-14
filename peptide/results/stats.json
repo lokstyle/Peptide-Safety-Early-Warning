@@ -1,0 +1,30 @@
+{
+ "train_pairs": 558,
+ "train_pos": 163,
+ "test_pairs": 628,
+ "test_pos": 176,
+ "test_pos_approved": 156,
+ "test_pos_unapproved": 20,
+ "test_emerging_pairs": 414,
+ "test_emerging_pos": 65,
+ "test_pos_case": 20,
+ "test_pos_faers": 163,
+ "best_gbm": {
+  "n_estimators": 100,
+  "learning_rate": 0.03,
+  "num_leaves": 8,
+  "min_child_samples": 5,
+  "class_weight": "balanced"
+ },
+ "best_C": 0.1,
+ "lr_val": {
+  "0.01": 0.564784009400454,
+  "0.1": 0.6147816803726787,
+  "1": 0.5923570685717119,
+  "10": 0.5746993744623241
+ },
+ "lead": {
+  "n": 8,
+  "median_months": 7.769382391590012
+ }
+}
